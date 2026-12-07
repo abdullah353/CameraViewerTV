@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Home Cameras</string>
+    <string name="no_cameras">No cameras configured</string>
+    <string name="camera_error">Unable to connect to camera</string>
+    <string name="press_back">Press BACK to return to grid</string>
+</resources>
